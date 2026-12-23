@@ -11,3 +11,9 @@ Android sürüm kodu 20. Kayıt biçimi değişmedi.
 - 29 yaş üstü ve potansiyeline ulaşmış oyuncular antrenmanla güçlenmez, kimyaları artar.
 
 10.8'deki inşaat hızlandırma ve 10.7.1'deki yan menü düzeltmesi bu sürümde de var.
+
+## 10.9.1
+Android sürüm kodu 21. Altyapı oyuncusunun "A takıma al" düğmesi kadro 32 kişiyle doluyken artık "A takım dolu (32/32)" yazıyor. APK iş dosyası depoda birden çok zip olduğunda en yüksek sürümlü zip'i kullanıyor.
+
+## 10.9.2
+Android sürüm kodu 22. A takım oyuncularının işlemlerine "Sözleşmeyi feshet" eklendi. Kalan maaşın yarısı tazminat olarak kasadan ya da altınla ödenir, oyuncu serbest kalır ve kadroda yer açılır. Kiralık gelen ve kirada olan oyuncularda bu düğme çıkmaz.
